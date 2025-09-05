@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #282c34;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.music-player {
+  text-align: center;
+  background: #444;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.current-song h2, .current-song p {
+  margin: 5px 0;
+}
+
+.controls button {
+  background: #555;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #777;
+}
+
+.progress-container {
+  margin: 10px 0;
+}
+
+#progress-bar {
+  width: 100%;
+}
+
+.volume-control {
+  margin: 10px 0;
+}
+
+.playlist ul {
+  list-style: none;
+  padding: 0;
+}
+
+.playlist li {
+  padding: 5px;
+  cursor: pointer;
+}
+
+.playlist li:hover {
+  background: #555;
+}
